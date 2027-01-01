@@ -23,6 +23,7 @@ this project is not intended for actual use, it's a fun side quest for me
 - use help command for help
 
 ## Todos
+- [ ] Modulize knock knock into mutliuple files
 - [ ] Make a repeating dot animation, to repeat till the waiting task is done
 - [ ] Make the input in prompt be concurrent so that Knock Knock updates dynamicly without +r action
 - [ ] Fix Knock Knock's messages be always ordered in both ends and never disorganized
