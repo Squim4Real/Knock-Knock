@@ -23,7 +23,6 @@ this project is not intended for actual use, it's a fun side quest for me
 - use help command for help
 
 ## Todos
-- [ ] Make all of Knock Knock's output colored and visually appealing
 - [ ] Make the input in prompt be concurrent so that Knock Knock updates dynamicly without +r action
 - [ ] Fix Knock Knock's messages be always ordered in both ends and never disorganized
 - [ ] Handle unexpected disconnects that avoid using +q action (network failure, device shutting down)
