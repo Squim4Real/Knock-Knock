@@ -91,8 +91,8 @@ let style* = (
 )
 
 let help*: seq[string] = @[
-  "Knock Knock!🚪 - kn <command> <argument>",
-  "      ──────────────────────",
+  "Knock Knock!🚪 - kn <command>",
+  "   ──────────────────────",
   style.italic & "       Talk to your roommate" & style.reset,
   "",
   "- " & style.fgYellow & style.italic & "commands:" & style.reset,
